@@ -1,0 +1,10 @@
+*.vsidx
+*.suo
+*.exe
+*.pdb
+*.cache
+*.txt
+*.backup.json
+bin/
+obj/
+.vs/
